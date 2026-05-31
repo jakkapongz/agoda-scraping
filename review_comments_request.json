@@ -1,0 +1,39 @@
+{
+    "_providerId_agoda": 332,
+    "_providerId_booking": 3038,
+    "hotelId": 8315,
+    "providerId": 332,
+    "demographicId": 0,
+    "page": 1,
+    "_pageSize": 70,
+    "pageSize": 100,
+    "sorting": 3,
+    "_1": "รีวิวล่าสุด",
+    "_2": "คะแนนรีวิว (มากไปน้อย)",
+    "_3": "คะแนนรีวิว (น้อยไปมาก)",
+    "_7": "มีประโยชน์ที่สุด",
+    "providerIds": [
+        332
+    ],
+    "isReviewPage": true,
+    "isCrawlablePage": true,
+    "filters": {
+        "_language": [1],
+        "language": [22],
+        "room": []
+    },
+    "searchFilters": [
+        {
+            "id": 0,
+            "value": [
+                "0"
+            ]
+        },
+        {
+            "id": 7,
+            "value": [
+                "2"
+            ]
+        }
+    ]
+}

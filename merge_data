@@ -1,0 +1,16 @@
+#!/bin/bash
+
+#target="agoda"
+
+#cat data/$target/th_*/*sample_data.txt >> data/$target/agoda_reviews.txt
+#cat data/$target/th_*/*hotels_1.txt >> data/$target/agoda_hotels.txt
+
+#cat data/$target/th_*/*sample_data.txt >> data/$target/booking_reviews.txt
+#cat data/$target/th_*/*hotels_1.txt >> data/$target/booking_hotels.txt
+
+#cat data/$target/th_*/cities*/*sample_data.txt >> data/$target/agoda_reviews.txt
+#cat data/$target/th_*/cities*/*hotels_1.txt >> data/$target/agoda_hotels.txt
+
+cat /Users/j4kkapongz/PyCharm/agoda-scraping/10232023_worse_first/*.txt >> /Users/j4kkapongz/PyCharm/agoda-scraping/10232023_worse_first/all_worse_comments.txt
+
+wc -l /Users/j4kkapongz/PyCharm/agoda-scraping/10232023_worse_first/all_worse_comments.txt

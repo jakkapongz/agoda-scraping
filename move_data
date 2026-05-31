@@ -1,0 +1,9 @@
+#!/bin/bash
+
+target="cities9"
+
+mv *Area*.txt data/agoda_rerun3/th_area_$target
+mv *City*.txt data/agoda_rerun3/th_city_$target
+mv *Landmark*.txt data/agoda_rerun3/th_landmark_$target
+
+wc -l data/agoda_rerun3/th_area_$target/*.txt data/agoda_rerun3/th_city_$target/*.txt data/agoda_rerun3/th_landmark_$target/*.txt
